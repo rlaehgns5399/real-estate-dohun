@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -53,5 +53,16 @@ jobs:
         with:
           path: dist
 
+      # deploy-pages는 업로드 직후 artifact 목록을 딱 한 번만 조회하고 재시도하지 않는다.
+      # GitHub 쪽 목록 반영이 늦으면 업로드가 끝났는데도 0개(12/14)나 2개(12/02)로 잡혀 실패한다.
+      # 그래서 첫 시도가 실패하면 30초 기다렸다가 한 번 더 배포한다. 두 번째도 실패하면 job이 실패한다.
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
