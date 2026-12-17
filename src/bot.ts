@@ -1,4 +1,5 @@
 import "dotenv/config";
+import "@/utils/log-colors";
 import { createInterface } from "node:readline";
 import { Telegraf } from "telegraf";
 import { env } from "@/config/env";

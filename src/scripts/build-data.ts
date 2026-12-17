@@ -1,4 +1,5 @@
 import "dotenv/config";
+import "@/utils/log-colors";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import { DATA_FILE } from "@/paths";

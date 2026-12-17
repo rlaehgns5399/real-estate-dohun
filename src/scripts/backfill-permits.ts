@@ -1,4 +1,5 @@
 import "dotenv/config";
+import "@/utils/log-colors";
 import { APARTMENT_ITEMS } from "@/constants/items";
 import { collectPermits } from "@/services/land-permit";
 

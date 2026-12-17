@@ -1,9 +1,12 @@
 import axios from "axios";
+import { DRY_RUN } from "@/config/run-mode";
 import { supabase } from "@/db/client";
 import type { ApartmentItem, KbPrice } from "@/types";
 import { AREA_TOLERANCE } from "@/utils/constants";
 import { delay } from "@/utils/delay";
 import { formatMan } from "@/utils/format";
+import { loadLastRun, saveLastRun } from "@/utils/last-run";
+import { deltaTag } from "@/utils/log-colors";
 
 const HEADERS = {
   "User-Agent":
@@ -66,6 +69,8 @@ function mergeAreas(matches: KbAreaData[]): Omit<KbPrice, "complexNo" | "area" |
 export async function fetchKbPrice(
   apt: ApartmentItem,
   targetArea: number,
+  /** 직전 실행 때의 시세. 주면 로그에 "(+1,000만)"처럼 변화를 붙인다. */
+  previous?: KbLastRun[string],
 ): Promise<KbPrice | null> {
   if (!apt.kbComplexId) return null;
 
@@ -99,8 +104,9 @@ export async function fetchKbPrice(
     .join(" + ");
   const typeInfo = matches.length > 1 ? `주택형 ${matches.length}개 병합: ${detail}` : detail;
   console.log(
-    `[kb] ${apt.name} ${targetArea}㎡: 매매 ${formatMan(merged.dealPriceGeneral)} · ` +
-      `전세 ${formatMan(merged.jeonseGeneral)} — ${typeInfo}`,
+    `[kb] ${apt.name} ${targetArea}㎡: ` +
+      `매매 ${formatMan(merged.dealPriceGeneral)}${priceDelta(merged.dealPriceGeneral, previous?.deal)} · ` +
+      `전세 ${formatMan(merged.jeonseGeneral)}${priceDelta(merged.jeonseGeneral, previous?.jeonse)} — ${typeInfo}`,
   );
 
   return {
@@ -111,46 +117,77 @@ export async function fetchKbPrice(
   };
 }
 
+/** `${단지명}:${면적}` → 직전 실행 때의 매매·전세 일반가 (만원) */
+type KbLastRun = Record<string, { deal: number; jeonse: number }>;
+
+/**
+ * 시세는 내려가는 것도 봐야 하므로 오르면 "(+N)", 내리면 "(-N)"을 붙인다.
+ * 직전 값이 없거나 어느 한쪽이 0(시세 미제공)이면 비교하지 않는다.
+ */
+function priceDelta(current: number, previous: number | undefined): string {
+  if (!previous || !current) return "";
+  return deltaTag(current - previous, formatMan, { showDecrease: true });
+}
+
 /** 마이그레이션 전이라 area / jeonse_price_general 칼럼이 없을 때의 안내 */
 function isMissingColumn(message: string): boolean {
   return /column .* does not exist|Could not find the .* column/i.test(message);
+}
+
+/** 실행마다 한 행씩 쌓는다 (중복 제거 없음 — 같은 날 여러 번 돌리면 여러 행) */
+async function saveKbPrice(apt: ApartmentItem, price: KbPrice): Promise<void> {
+  const { error } = await supabase.from("kb_prices").insert({
+    apartment_name: apt.name,
+    area: price.area,
+    deal_price_general: price.dealPriceGeneral,
+    deal_price_lower: price.dealPriceLower,
+    deal_price_upper: price.dealPriceUpper,
+    jeonse_price_general: price.jeonseGeneral,
+    base_date: price.baseDate,
+  });
+
+  if (error) {
+    if (isMissingColumn(error.message)) {
+      throw new Error(
+        "[kb] kb_prices에 area / jeonse_price_general 칼럼이 없습니다. " +
+          "src/db/migrations/001-kb-prices-per-area.sql을 Supabase SQL Editor에서 실행하세요.",
+      );
+    }
+    throw new Error(`[kb] ${apt.name} ${price.area}㎡ 저장 실패: ${error.message}`);
+  }
 }
 
 /** KB 시세를 면적별로 DB에 저장 */
 export async function collectKbPrices(apartments: ApartmentItem[]): Promise<KbPrice[]> {
   const results: KbPrice[] = [];
 
+  const lastRun = await loadLastRun<KbLastRun>("kb");
+  // 이번에 시세가 안 나온 면적의 기록도 남도록 직전 기록 위에 덮어쓴다.
+  const nextRun: KbLastRun = { ...lastRun };
+
   for (const apt of apartments) {
     if (!apt.kbComplexId) continue;
 
     for (const target of apt.areas) {
-      const price = await fetchKbPrice(apt, target.area);
+      const key = `${apt.name}:${target.area}`;
+      const price = await fetchKbPrice(apt, target.area, lastRun?.[key]);
       if (!price) continue;
+      // 0(그 시점 시세 미제공)은 기준값으로 쓰지 않고 직전 값을 남긴다. 그래야 다음 실행에서 비교가 이어진다.
+      const prev = lastRun?.[key];
+      nextRun[key] = {
+        deal: price.dealPriceGeneral || (prev?.deal ?? 0),
+        jeonse: price.jeonseGeneral || (prev?.jeonse ?? 0),
+      };
 
-      const { error } = await supabase.from("kb_prices").insert({
-        apartment_name: apt.name,
-        area: price.area,
-        deal_price_general: price.dealPriceGeneral,
-        deal_price_lower: price.dealPriceLower,
-        deal_price_upper: price.dealPriceUpper,
-        jeonse_price_general: price.jeonseGeneral,
-        base_date: price.baseDate,
-      });
-
-      if (error) {
-        if (isMissingColumn(error.message)) {
-          throw new Error(
-            "[kb] kb_prices에 area / jeonse_price_general 칼럼이 없습니다. " +
-              "src/db/migrations/001-kb-prices-per-area.sql을 Supabase SQL Editor에서 실행하세요.",
-          );
-        }
-        throw new Error(`[kb] ${apt.name} ${target.area}㎡ 저장 실패: ${error.message}`);
-      }
+      if (!DRY_RUN) await saveKbPrice(apt, price);
 
       results.push(price);
       await delay(300);
     }
   }
+
+  // 전부 저장에 성공했을 때만 기록한다. 중간에 던지면 직전 기록이 그대로 남는다.
+  await saveLastRun("kb", nextRun);
 
   console.log(`[kb] 시세 ${results.length}건 수집 완료`);
   return results;

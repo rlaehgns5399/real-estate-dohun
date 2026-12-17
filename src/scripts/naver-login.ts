@@ -1,3 +1,4 @@
+import "@/utils/log-colors";
 import { launchNaverBrowser, NAVER_PROFILE_DIR } from "@/collectors/naver-browser";
 
 /**

@@ -1,6 +1,9 @@
 import { fetchPermitRange, matchesParcel, recentWindow } from "@/collectors/land-permit";
+import { DRY_RUN } from "@/config/run-mode";
 import { supabase } from "@/db/client";
 import type { ApartmentItem, LandPermit } from "@/types";
+import { loadLastRun, saveLastRun } from "@/utils/last-run";
+import { deltaTag } from "@/utils/log-colors";
 
 /** 한 번에 보내는 행 수. 백필은 수천 건이 나올 수 있어 나눠 보낸다. */
 const CHUNK = 500;
@@ -25,6 +28,12 @@ function toRow(p: LandPermit) {
   };
 }
 
+/** 접수 한 건을 가리키는 키 — DB upsert 충돌 키와 같은 조합 */
+const permitKey = (p: LandPermit) => `${p.sggCd}-${p.accYear}-${p.accNo}-${p.objSeqno}`;
+
+/** 단지명 → 직전 실행 때 조사 창 안에 있던 "허가" 건의 키 목록 */
+type PermitLastRun = Record<string, string[]>;
+
 /** 마이그레이션 전이라 테이블이 없을 때의 안내 */
 function isMissingTable(message: string): boolean {
   return /relation .* does not exist|Could not find the table/i.test(message);
@@ -37,6 +46,7 @@ function isMissingTable(message: string): boolean {
  * 있어서(JOB_GBN_NM은 허가/취하/취소/기타 네 가지다) 최신 상태를 따라가야 한다.
  */
 async function savePermits(permits: LandPermit[]): Promise<void> {
+  if (DRY_RUN) return;
   for (let i = 0; i < permits.length; i += CHUNK) {
     const { error } = await supabase
       .from("land_permits")
@@ -67,6 +77,8 @@ export async function collectPermits(
   from: Date,
   to: Date,
   label = "조사",
+  /** 직전 실행 때 본 허가 건의 키. 주면 처음 보는 허가 건 수를 "(+N)"으로 붙인다. */
+  seenGranted?: ReadonlySet<string>,
 ): Promise<LandPermit[]> {
   const parcel = apt.permitParcel;
   if (!parcel) return [];
@@ -89,8 +101,15 @@ export async function collectPermits(
     );
   }
 
-  const granted = mine.filter((p) => p.jobGbnNm === "허가").length;
-  console.log(`[토지거래허가 ${label}] ${apt.name} ${day(from)}~${day(to)}: ${granted}건`);
+  const granted = mine.filter((p) => p.jobGbnNm === "허가");
+  // 조사 창이 매일 밀리므로 건수 차이가 아니라 처음 보는 접수 건을 센다. 그래야 오래된 건이
+  // 창 밖으로 빠지는 날에 새 건이 들어와도 상쇄돼 사라지지 않는다.
+  const added = seenGranted
+    ? deltaTag(granted.filter((p) => !seenGranted.has(permitKey(p))).length)
+    : "";
+  console.log(
+    `[토지거래허가 ${label}] ${apt.name} ${day(from)}~${day(to)}: ${granted.length}건${added}`,
+  );
 
   return mine;
 }
@@ -99,8 +118,20 @@ export async function collectPermits(
 export async function updateRecentPermits(apartments: ApartmentItem[]): Promise<void> {
   const { from, to } = recentWindow();
 
+  const lastRun = await loadLastRun<PermitLastRun>("permits");
+  const nextRun: PermitLastRun = {};
+
   for (const apt of apartments) {
     if (!apt.permitParcel) continue;
-    await collectPermits(apt, from, to);
+    // 직전 기록에 이 단지가 없으면(처음 실행, 새로 추가한 단지) 비교하지 않는다.
+    const seen = lastRun?.[apt.name] ? new Set(lastRun[apt.name]) : undefined;
+    const mine = await collectPermits(apt, from, to, "조사", seen);
+    const granted = mine.filter((p) => p.jobGbnNm === "허가").map(permitKey);
+    // 0건이면 직전 기록을 유지한다. 조회가 빈 결과를 준 날 빈 목록을 저장하면 다음 실행에서
+    // 창 안의 허가가 전부 "처음 본 건"으로 잡힌다. 키는 접수번호라 오래된 키가 남아도 오판은 없다.
+    nextRun[apt.name] = granted.length > 0 ? granted : (lastRun?.[apt.name] ?? []);
   }
+
+  // 끝까지 성공했을 때만 기록한다. 중간에 던지면 직전 기록이 그대로 남는다.
+  await saveLastRun("permits", nextRun);
 }

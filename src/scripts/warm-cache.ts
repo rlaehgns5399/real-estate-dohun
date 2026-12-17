@@ -1,4 +1,5 @@
 import "dotenv/config";
+import "@/utils/log-colors";
 
 /**
  * 배포된 페이지를 미리 한 번 긁어 CDN 엣지 캐시를 채운다.

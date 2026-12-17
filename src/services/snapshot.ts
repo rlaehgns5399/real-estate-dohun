@@ -1,4 +1,5 @@
 import { fetchListings } from "@/collectors/naver";
+import { DRY_RUN } from "@/config/run-mode";
 import { fetchAllRows, supabase } from "@/db/client";
 import type { ApartmentItem, Listing, ListingDiff } from "@/types";
 import { AREA_TOLERANCE } from "@/utils/constants";
@@ -87,24 +88,30 @@ async function upsertNewListings(naverComplexId: string, listings: Listing[]): P
   }
 }
 
-async function detectPriceChanges(
+/** 호가가 바뀐 매물과 그 DB 행. 판정만 하고 쓰지 않는다 (dry-run에서도 변동을 보여주기 위해). */
+function detectPriceChanges(
   currentListings: Listing[],
   existingRows: DbListingRow[],
-): Promise<Array<{ listing: Listing; prevPrice: string }>> {
-  const changed: Array<{ listing: Listing; prevPrice: string }> = [];
+): Array<{ listing: Listing; prevPrice: string; rowId: number }> {
+  const changed: Array<{ listing: Listing; prevPrice: string; rowId: number }> = [];
 
   for (const l of currentListings) {
     const row = existingRows.find((r) => r.article_id === l.articleId);
     if (row && row.price !== l.price) {
-      changed.push({ listing: l, prevPrice: row.price });
-      await supabase
-        .from("listings")
-        .update({ price: l.price, last_seen_at: new Date().toISOString() })
-        .eq("id", row.id);
+      changed.push({ listing: l, prevPrice: row.price, rowId: row.id });
     }
   }
 
   return changed;
+}
+
+async function updatePrices(changed: Array<{ listing: Listing; rowId: number }>): Promise<void> {
+  for (const { listing, rowId } of changed) {
+    await supabase
+      .from("listings")
+      .update({ price: listing.price, last_seen_at: new Date().toISOString() })
+      .eq("id", rowId);
+  }
 }
 
 async function updateActiveTimestamps(ids: number[]): Promise<void> {
@@ -201,17 +208,28 @@ export async function updateListingsSnapshot(apt: ApartmentItem): Promise<Listin
   const revivedRows = knownRows.filter((r) => !r.is_active && currentArticleIds.has(r.article_id));
   const removedRows = activeRows.filter((r) => !currentArticleIds.has(r.article_id));
 
-  await upsertNewListings(naverComplexId, newListings);
-  await reactivateListings(revivedRows.map((r) => r.id));
-  const priceChangedListings = await detectPriceChanges(currentListings, knownRows);
+  const priceChanges = detectPriceChanges(currentListings, knownRows);
 
-  const stillActiveIds = activeRows
-    .filter((r) => currentArticleIds.has(r.article_id))
-    .map((r) => r.id);
-  await updateActiveTimestamps(stillActiveIds);
-  await deactivateListings(removedRows.map((r) => r.id));
+  // dry-run은 변동 판정까지만 하고 쓰지 않는다. 여기서 쓰면 다음 실제 실행에서
+  // 이번에 본 신규·삭제 매물이 이미 반영된 것으로 보여 변동이 사라진다.
+  if (!DRY_RUN) {
+    await upsertNewListings(naverComplexId, newListings);
+    await reactivateListings(revivedRows.map((r) => r.id));
+    await updatePrices(priceChanges);
 
-  await recordAskSnapshot(apt, currentListings);
+    const stillActiveIds = activeRows
+      .filter((r) => currentArticleIds.has(r.article_id))
+      .map((r) => r.id);
+    await updateActiveTimestamps(stillActiveIds);
+    await deactivateListings(removedRows.map((r) => r.id));
+
+    await recordAskSnapshot(apt, currentListings);
+  }
+
+  const priceChangedListings = priceChanges.map(({ listing, prevPrice }) => ({
+    listing,
+    prevPrice,
+  }));
 
   const removedListings = removedRows.map((r) => dbRowToListing(r, naverComplexId));
 

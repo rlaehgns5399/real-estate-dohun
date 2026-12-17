@@ -1,8 +1,11 @@
 import axios from "axios";
 import { env } from "@/config/env";
+import { DRY_RUN } from "@/config/run-mode";
 import { APARTMENT_ITEMS } from "@/constants/items";
 import { supabase } from "@/db/client";
 import type { Transaction } from "@/types";
+import { loadLastRun, saveLastRun } from "@/utils/last-run";
+import { deltaTag } from "@/utils/log-colors";
 
 const BASE_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev";
 
@@ -142,6 +145,25 @@ function getMonthsFrom(startYear: number, startMonth: number): string[] {
   return months;
 }
 
+async function saveTransaction(t: Transaction): Promise<void> {
+  await supabase.from("transactions").upsert(
+    {
+      apartment_name: t.apartmentName,
+      region_code: t.regionCode,
+      deal_date: t.dealDate,
+      price: t.price,
+      area: t.area,
+      floor: t.floor,
+      build_year: t.buildYear,
+      road_address: t.roadAddress,
+    },
+    { onConflict: "apartment_name,deal_date,price,area,floor" },
+  );
+}
+
+/** `${regionCode}:${YYYYMM}` → 그 달의 건수. 직전 실행과 비교해 "(+N)"을 붙이는 데 쓴다. */
+type CountSnapshot = Record<string, { total: number; matched: number }>;
+
 /** 관심 아파트의 실거래가만 필터링하여 DB에 저장 (2026년 3월 ~ 현재월) */
 export async function collectTransactions(): Promise<Transaction[]> {
   const months = getMonthsFrom(2026, 3);
@@ -150,6 +172,10 @@ export async function collectTransactions(): Promise<Transaction[]> {
   const regionCodes = [...new Set(APARTMENT_ITEMS.map((a) => a.regionCode))];
 
   const allTransactions: Transaction[] = [];
+
+  const prevSnapshot = await loadLastRun<CountSnapshot>("molit");
+  // 이번에 조회하지 않은 달의 기록도 남도록 직전 스냅샷 위에 덮어쓴다.
+  const nextSnapshot: CountSnapshot = { ...prevSnapshot };
 
   for (const regionCode of regionCodes) {
     for (const dealYm of months) {
@@ -166,28 +192,25 @@ export async function collectTransactions(): Promise<Transaction[]> {
       );
 
       for (const t of filtered) {
-        await supabase.from("transactions").upsert(
-          {
-            apartment_name: t.apartmentName,
-            region_code: t.regionCode,
-            deal_date: t.dealDate,
-            price: t.price,
-            area: t.area,
-            floor: t.floor,
-            build_year: t.buildYear,
-            road_address: t.roadAddress,
-          },
-          { onConflict: "apartment_name,deal_date,price,area,floor" },
-        );
-
+        if (!DRY_RUN) await saveTransaction(t);
         allTransactions.push(t);
       }
 
+      const key = `${regionCode}:${dealYm}`;
+      nextSnapshot[key] = { total: all.length, matched: filtered.length };
+      // 직전 실행 기록이 아예 없으면 표시하지 않는다. 기록은 있는데 그 달만 없으면(새 달) 0건에서 늘어난 것으로 본다.
+      const added = prevSnapshot
+        ? deltaTag(filtered.length - (prevSnapshot[key]?.matched ?? 0))
+        : "";
+
       console.log(
-        `[molit] ${regionCode} ${dealYm}: 전체 ${all.length}건 중 관심 아파트 ${filtered.length}건`,
+        `[molit] ${regionCode} ${dealYm}: 전체 ${all.length}건 중 관심 아파트 ${filtered.length}건${added}`,
       );
     }
   }
+
+  // 수집이 끝까지 성공했을 때만 저장한다. 중간에 API 오류로 throw되면 직전 스냅샷이 그대로 남는다.
+  await saveLastRun("molit", nextSnapshot);
 
   // 날짜순 정렬 (최신 먼저)
   allTransactions.sort((a, b) => b.dealDate.localeCompare(a.dealDate));

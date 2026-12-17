@@ -1,4 +1,5 @@
 import "dotenv/config";
+import "@/utils/log-colors";
 import { fetchKbHistory } from "@/collectors/kb";
 import { APARTMENT_ITEMS } from "@/constants/items";
 import { supabase } from "@/db/client";

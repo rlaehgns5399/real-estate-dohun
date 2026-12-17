@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "tsx src/index.ts",
+    "dry-run": "tsx src/index.ts --dry-run",
     "telegram": "tsx src/telegram.ts",
     "naver:login": "tsx src/scripts/naver-login.ts",
     "data": "tsx src/scripts/build-data.ts",
