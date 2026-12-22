@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:28:35.519Z",
+  "generatedAt": "2026-12-22T05:06:26.345Z",
   "apartments": [
     {
       "name": "강동리엔파크14단지",
@@ -20,9 +20,9 @@
             "kbGeneral": 92000,
             "kbLower": 87500,
             "kbUpper": 96500,
-            "activeCount": 22,
-            "newCount": 12,
-            "removedCount": 16,
+            "activeCount": 23,
+            "newCount": 13,
+            "removedCount": 19,
             "askDealGap": -3500,
             "purchasePrice": 89000,
             "vsPurchase": 10500,
@@ -223,11 +223,11 @@
                 "y": 90500
               },
               {
-                "t": 1797336000000,
+                "t": 1797552000000,
                 "y": 92000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 92000
               }
             ],
@@ -257,11 +257,11 @@
                 "y": 85500
               },
               {
-                "t": 1797336000000,
+                "t": 1797552000000,
                 "y": 87500
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 87500
               }
             ],
@@ -311,11 +311,11 @@
                 "y": 95500
               },
               {
-                "t": 1797336000000,
+                "t": 1797552000000,
                 "y": 96500
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 96500
               }
             ],
@@ -425,7 +425,11 @@
                 "y": 95000
               },
               {
-                "t": 1797465600000,
+                "t": 1797681600000,
+                "y": 96000
+              },
+              {
+                "t": 1797897600000,
                 "y": 96000
               }
             ],
@@ -459,11 +463,11 @@
                 "y": 103000
               },
               {
-                "t": 1796817600000,
+                "t": 1797033600000,
                 "y": 100000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 100000
               }
             ],
@@ -595,6 +599,10 @@
               {
                 "t": 1794873600000,
                 "y": 1
+              },
+              {
+                "t": 1797552000000,
+                "y": 1
               }
             ]
           },
@@ -610,7 +618,7 @@
               "realtorName": "파크공인중개사사무소",
               "confirmDate": "20261215",
               "firstSeenAt": "2026-12-17T04:28:32.041683+00:00",
-              "daysOnMarket": 0,
+              "daysOnMarket": 5,
               "isNew": false
             },
             {
@@ -624,7 +632,7 @@
               "realtorName": "리엔파크(단지내) 공인중개사사무소",
               "confirmDate": "20261127",
               "firstSeenAt": "2026-12-01T02:16:50.216598+00:00",
-              "daysOnMarket": 16,
+              "daysOnMarket": 21,
               "isNew": false
             },
             {
@@ -638,20 +646,20 @@
               "realtorName": "행복동원2공인중개사사무소",
               "confirmDate": "20261205",
               "firstSeenAt": "2026-12-08T02:21:32.540944+00:00",
-              "daysOnMarket": 9,
+              "daysOnMarket": 14,
               "isNew": false
             },
             {
-              "articleId": "2668419189",
+              "articleId": "2669572282",
               "price": 97000,
               "priceText": "9억 7,000",
               "floor": "저층/14층",
               "buildingName": "1403동",
               "direction": "남동향",
-              "description": "신혼부부강력추천매물 입주협의 아이들키우기좋은아파트",
-              "realtorName": "미사강변동일하이빌공인중개사사무소",
-              "confirmDate": "20261216",
-              "firstSeenAt": "2026-12-17T04:28:29.147035+00:00",
+              "description": "입주협의, 입주5년차 신축, 트인뷰, 밝은집",
+              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:20.364758+00:00",
               "daysOnMarket": 0,
               "isNew": true
             },
@@ -666,21 +674,7 @@
               "realtorName": "소현공인중개사사무소",
               "confirmDate": "20261125",
               "firstSeenAt": "2026-11-26T05:49:42.39243+00:00",
-              "daysOnMarket": 20,
-              "isNew": false
-            },
-            {
-              "articleId": "2664938317",
-              "price": 98000,
-              "priceText": "9억 8,000",
-              "floor": "저층/14층",
-              "buildingName": "1403동",
-              "direction": "남향",
-              "description": "파크추천.풀인테리어.시에어컨.채광굿.입주협의가능",
-              "realtorName": "파크공인중개사사무소",
-              "confirmDate": "20261130",
-              "firstSeenAt": "2026-12-01T02:16:45.56935+00:00",
-              "daysOnMarket": 16,
+              "daysOnMarket": 25,
               "isNew": false
             },
             {
@@ -694,7 +688,7 @@
               "realtorName": "행복동원2공인중개사사무소",
               "confirmDate": "20261205",
               "firstSeenAt": "2026-12-08T02:21:32.174622+00:00",
-              "daysOnMarket": 9,
+              "daysOnMarket": 14,
               "isNew": false
             },
             {
@@ -708,22 +702,8 @@
               "realtorName": "파크공인중개사사무소",
               "confirmDate": "20261212",
               "firstSeenAt": "2026-12-14T12:58:05.439538+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
-            },
-            {
-              "articleId": "2668640976",
-              "price": 98000,
-              "priceText": "9억 8,000",
-              "floor": "4층/14층",
-              "buildingName": "1403동",
-              "direction": "남향",
-              "description": "신축5년차, 에어컨3대외 붙박이, 채광 우수, 강일역 도보권",
-              "realtorName": "미사서정(031-792-2444)공인중개사사무소",
-              "confirmDate": "20261217",
-              "firstSeenAt": "2026-12-17T04:28:25.982638+00:00",
-              "daysOnMarket": 0,
-              "isNew": true
             },
             {
               "articleId": "2668112871",
@@ -736,8 +716,50 @@
               "realtorName": "미사은호(031-793-9006)공인중개사사무소",
               "confirmDate": "20261215",
               "firstSeenAt": "2026-12-17T04:28:30.288242+00:00",
-              "daysOnMarket": 0,
+              "daysOnMarket": 5,
               "isNew": false
+            },
+            {
+              "articleId": "2669435316",
+              "price": 98000,
+              "priceText": "9억 8,000",
+              "floor": "4층/14층",
+              "buildingName": "1403동",
+              "direction": "남동향",
+              "description": "입주협의, 시스템 3대, 식세기 등 옵션 유, 주인거주로 집상태 최상",
+              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:18.683237+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669359311",
+              "price": 98000,
+              "priceText": "9억 8,000",
+              "floor": "저층/14층",
+              "buildingName": "1403동",
+              "direction": "남향",
+              "description": "5년차 신축급  씨스템에어컨등 옵션 다수 내부 깔끔한 추천 매물입니다",
+              "realtorName": "반석(428-0035)공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:23.024452+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669495609",
+              "price": 98000,
+              "priceText": "9억 8,000",
+              "floor": "저층/14층",
+              "buildingName": "1403동",
+              "direction": "남향",
+              "description": "중문. 붙밖이장. 에어컨빌트 교통여건우수",
+              "realtorName": "행복동원2공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:23.72152+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
             },
             {
               "articleId": "2664660306",
@@ -750,21 +772,7 @@
               "realtorName": "리엔파크(단지내)공인중개사사무소",
               "confirmDate": "20261128",
               "firstSeenAt": "2026-12-01T02:16:46.213707+00:00",
-              "daysOnMarket": 16,
-              "isNew": false
-            },
-            {
-              "articleId": "2664437194",
-              "price": 100000,
-              "priceText": "10억",
-              "floor": "고층/14층",
-              "buildingName": "1403동",
-              "direction": "남동향",
-              "description": "신혼부부강력추천매물 입주협의 아이들키우기좋은아파트",
-              "realtorName": "미사강변동일하이빌공인중개사사무소",
-              "confirmDate": "20261127",
-              "firstSeenAt": "2026-12-01T02:16:47.884322+00:00",
-              "daysOnMarket": 16,
+              "daysOnMarket": 21,
               "isNew": false
             },
             {
@@ -778,7 +786,7 @@
               "realtorName": "리엔파크(단지내) 공인중개사사무소",
               "confirmDate": "20261128",
               "firstSeenAt": "2026-12-01T02:16:49.627341+00:00",
-              "daysOnMarket": 16,
+              "daysOnMarket": 21,
               "isNew": false
             },
             {
@@ -792,7 +800,7 @@
               "realtorName": "미사강변동일하이빌 공인중개사 사무소",
               "confirmDate": "20261201",
               "firstSeenAt": "2026-12-02T01:55:37.948001+00:00",
-              "daysOnMarket": 15,
+              "daysOnMarket": 20,
               "isNew": false
             },
             {
@@ -806,21 +814,7 @@
               "realtorName": "미사강변동일하이빌 공인중개사 사무소",
               "confirmDate": "20261207",
               "firstSeenAt": "2026-12-08T02:21:31.990026+00:00",
-              "daysOnMarket": 9,
-              "isNew": false
-            },
-            {
-              "articleId": "2667644887",
-              "price": 100000,
-              "priceText": "10억",
-              "floor": "7층/14층",
-              "buildingName": "1403동",
-              "direction": "남향",
-              "description": "파크추천.신축5년차.풀인테리어. 로얄동로얄층. 공원산책로.입주협의",
-              "realtorName": "파크공인중개사사무소",
-              "confirmDate": "20261212",
-              "firstSeenAt": "2026-12-14T12:58:05.912259+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 14,
               "isNew": false
             },
             {
@@ -834,11 +828,25 @@
               "realtorName": "랜드윌공인중개사사무소",
               "confirmDate": "20261214",
               "firstSeenAt": "2026-12-14T12:58:07.619498+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
             },
             {
-              "articleId": "2668424626",
+              "articleId": "2669662277",
+              "price": 100000,
+              "priceText": "10억",
+              "floor": "7층/14층",
+              "buildingName": "1403동",
+              "direction": "남향",
+              "description": "입주가능,채광 굿, 식세기, 붙박이장, 집상태 좋은 환한집",
+              "realtorName": "자이하나(031-794-2011)공인중개사사무소",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:17.670567+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669151420",
               "price": 100000,
               "priceText": "10억",
               "floor": "12층/14층",
@@ -846,64 +854,78 @@
               "direction": "남동향",
               "description": "입주협의가능 시스템에어컨된  신혼부부강력추천",
               "realtorName": "미사강변동일하이빌공인중개사사무소",
-              "confirmDate": "20261216",
-              "firstSeenAt": "2026-12-17T04:28:27.029816+00:00",
-              "daysOnMarket": 0,
-              "isNew": true
-            },
-            {
-              "articleId": "2668418209",
-              "price": 100000,
-              "priceText": "10억",
-              "floor": "고층/14층",
-              "buildingName": "1403동",
-              "direction": "남동향",
-              "description": "입주협의 에어컨3대 중문 붙박이장 식세기 인덕션 풀옵션신혼부부강력추천",
-              "realtorName": "미사강변동일하이빌공인중개사사무소",
-              "confirmDate": "20261216",
-              "firstSeenAt": "2026-12-17T04:28:28.943418+00:00",
-              "daysOnMarket": 0,
-              "isNew": true
-            },
-            {
-              "articleId": "2668406227",
-              "price": 100000,
-              "priceText": "10억",
-              "floor": "고층/14층",
-              "buildingName": "1403동",
-              "direction": "남동향",
-              "description": "입주협의, 채광굿, 관리잘된 집, 시스템에어컨2, 중문, 식세기",
-              "realtorName": "자이사랑골든벨(031-795-1555)공인중개사사무소",
-              "confirmDate": "20261216",
-              "firstSeenAt": "2026-12-17T04:28:29.617893+00:00",
-              "daysOnMarket": 0,
-              "isNew": true
-            },
-            {
-              "articleId": "2668198666",
-              "price": 100000,
-              "priceText": "10억",
-              "floor": "고층/14층",
-              "buildingName": "1403동",
-              "direction": "남동향",
-              "description": "집상태 최상,채광 굿,에어컨2,식세기,붙박이장,풀옵션,날짜협의",
-              "realtorName": "자이하나(031-794-2011)공인중개사사무소",
-              "confirmDate": "20261215",
-              "firstSeenAt": "2026-12-17T04:28:29.816455+00:00",
+              "confirmDate": "20261219",
+              "firstSeenAt": "2026-12-22T05:06:19.225357+00:00",
               "daysOnMarket": 0,
               "isNew": false
             },
             {
-              "articleId": "2668198720",
+              "articleId": "2669573172",
               "price": 100000,
               "priceText": "10억",
               "floor": "고층/14층",
               "buildingName": "1403동",
               "direction": "남동향",
-              "description": "신축5년차, 채광 좋은 밝은집, 팬트리, 날짜협의",
+              "description": "입주협의, 시스템 3대, 안방 붙박이장, 냉장고장 등 옵션, 집상태 최상",
+              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:19.463074+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669662240",
+              "price": 100000,
+              "priceText": "10억",
+              "floor": "고층/14층",
+              "buildingName": "1403동",
+              "direction": "남동향",
+              "description": "햇살 좋은 예쁜집, 입주가능, 시스템에어컨, 강일역 역세권",
               "realtorName": "자이하나(031-794-2011)공인중개사사무소",
-              "confirmDate": "20261215",
-              "firstSeenAt": "2026-12-17T04:28:30.76992+00:00",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:19.878544+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669050997",
+              "price": 100000,
+              "priceText": "10억",
+              "floor": "고층/14층",
+              "buildingName": "1403동",
+              "direction": "남동향",
+              "description": "21p 큰문 방2  작은방붙박이장등 옵션 굿",
+              "realtorName": "큰문공인중개사사무소",
+              "confirmDate": "20261219",
+              "firstSeenAt": "2026-12-22T05:06:22.087995+00:00",
+              "daysOnMarket": 0,
+              "isNew": false
+            },
+            {
+              "articleId": "2669051012",
+              "price": 100000,
+              "priceText": "10억",
+              "floor": "고층/14층",
+              "buildingName": "1403동",
+              "direction": "남동향",
+              "description": "21p 큰문 방2  채광 굿 옵션 굿 추천매물",
+              "realtorName": "큰문공인중개사사무소",
+              "confirmDate": "20261219",
+              "firstSeenAt": "2026-12-22T05:06:22.608538+00:00",
+              "daysOnMarket": 0,
+              "isNew": false
+            },
+            {
+              "articleId": "2668968884",
+              "price": 100000,
+              "priceText": "10억",
+              "floor": "고층/14층",
+              "buildingName": "1403동",
+              "direction": "남동향",
+              "description": "트인뷰, 채광굿, 주인거주로 관리잘된 집, 시스템에어컨2, 중문",
+              "realtorName": "자이사랑골든벨(031-795-1555)공인중개사사무소",
+              "confirmDate": "20261218",
+              "firstSeenAt": "2026-12-22T05:06:22.825063+00:00",
               "daysOnMarket": 0,
               "isNew": false
             }
@@ -921,7 +943,7 @@
                 "realtorName": "반석(428-0035)공인중개사사무소",
                 "confirmDate": "20261211",
                 "firstSeenAt": "2026-12-14T12:58:11.007012+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 0,
                 "monthlyCost": 229
@@ -939,7 +961,7 @@
                 "realtorName": "파크공인중개사사무소",
                 "confirmDate": "20261214",
                 "firstSeenAt": "2026-12-14T12:58:07.807875+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 100,
                 "monthlyCost": 225
@@ -955,7 +977,7 @@
                 "realtorName": "골드(428-0001)공인중개사사무소",
                 "confirmDate": "20261214",
                 "firstSeenAt": "2026-12-14T12:58:12.213866+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 100,
                 "monthlyCost": 225
@@ -971,7 +993,7 @@
                 "realtorName": "골드(428-0001)공인중개사사무소",
                 "confirmDate": "20261214",
                 "firstSeenAt": "2026-12-14T12:58:13.194124+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 150,
                 "monthlyCost": 233
@@ -987,7 +1009,7 @@
                 "realtorName": "리엔파크(단지내) 공인중개사사무소",
                 "confirmDate": "20261209",
                 "firstSeenAt": "2026-12-14T12:58:13.705874+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 150,
                 "monthlyCost": 233
@@ -1003,26 +1025,10 @@
                 "realtorName": "반석(428-0035)공인중개사사무소",
                 "confirmDate": "20261214",
                 "firstSeenAt": "2026-12-14T12:58:11.832071+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 200,
                 "monthlyCost": 242
-              },
-              {
-                "articleId": "2664684622",
-                "price": 15000,
-                "priceText": "1억 5,000/180",
-                "floor": "저층/14층",
-                "buildingName": "1403동",
-                "direction": "남동향",
-                "description": "귀한 신축 소형월세, 가전옵션 다수, 입주일 협의, 좋은 위치, 신혼부부",
-                "realtorName": "어반사랑공인중개사사무소",
-                "confirmDate": "20261128",
-                "firstSeenAt": "2026-12-01T02:16:45.760185+00:00",
-                "daysOnMarket": 16,
-                "isNew": false,
-                "monthlyRent": 180,
-                "monthlyCost": 243
               },
               {
                 "articleId": "2664669895",
@@ -1035,7 +1041,7 @@
                 "realtorName": "골드(428-0001)공인중개사사무소",
                 "confirmDate": "20261128",
                 "firstSeenAt": "2026-12-01T02:16:48.912906+00:00",
-                "daysOnMarket": 16,
+                "daysOnMarket": 21,
                 "isNew": false,
                 "monthlyRent": 180,
                 "monthlyCost": 243
@@ -1051,23 +1057,7 @@
                 "realtorName": "반석공인중개사사무소",
                 "confirmDate": "20261128",
                 "firstSeenAt": "2026-12-01T02:16:49.813253+00:00",
-                "daysOnMarket": 16,
-                "isNew": false,
-                "monthlyRent": 180,
-                "monthlyCost": 243
-              },
-              {
-                "articleId": "2666646004",
-                "price": 15000,
-                "priceText": "1억 5,000/180",
-                "floor": "저층/14층",
-                "buildingName": "1403동",
-                "direction": "남동향",
-                "description": "귀한 신축 소형월세, 가전옵션 다수, 입주일 협의, 좋은 위치, 신혼부부",
-                "realtorName": "어반사랑공인중개사사무소",
-                "confirmDate": "20261208",
-                "firstSeenAt": "2026-12-08T02:21:30.836906+00:00",
-                "daysOnMarket": 9,
+                "daysOnMarket": 21,
                 "isNew": false,
                 "monthlyRent": 180,
                 "monthlyCost": 243
@@ -1083,24 +1073,24 @@
                 "realtorName": "파크공인중개사사무소",
                 "confirmDate": "20261205",
                 "firstSeenAt": "2026-12-08T02:21:32.358559+00:00",
-                "daysOnMarket": 9,
+                "daysOnMarket": 14,
                 "isNew": false,
                 "monthlyRent": 170,
                 "monthlyCost": 253
               },
               {
-                "articleId": "2666908705",
+                "articleId": "2669511453",
                 "price": 20000,
                 "priceText": "2억/170",
                 "floor": "14층/14층",
                 "buildingName": "1403동",
                 "direction": "남향",
-                "description": "적극추천.공원길이용편리.풀인테리어.교통굿.입주협의가능.",
-                "realtorName": "파크공인중개사사무소",
-                "confirmDate": "20261209",
-                "firstSeenAt": "2026-12-09T05:48:34.263637+00:00",
-                "daysOnMarket": 7,
-                "isNew": false,
+                "description": "추천월세.관리굿.채광굿.남향.주방인테리어.날짜협의.보증급협의",
+                "realtorName": "미래로공인중개사사무소",
+                "confirmDate": "20261221",
+                "firstSeenAt": "2026-12-22T05:06:18.162164+00:00",
+                "daysOnMarket": 0,
+                "isNew": true,
                 "monthlyRent": 170,
                 "monthlyCost": 253
               },
@@ -1115,7 +1105,7 @@
                 "realtorName": "리엔파크(단지내) 공인중개사사무소",
                 "confirmDate": "20261207",
                 "firstSeenAt": "2026-12-08T02:21:31.020518+00:00",
-                "daysOnMarket": 9,
+                "daysOnMarket": 14,
                 "isNew": false,
                 "monthlyRent": 160,
                 "monthlyCost": 264
@@ -1131,7 +1121,7 @@
                 "realtorName": "리엔파크(단지내)공인중개사사무소",
                 "confirmDate": "20261210",
                 "firstSeenAt": "2026-12-14T12:58:10.525992+00:00",
-                "daysOnMarket": 2,
+                "daysOnMarket": 7,
                 "isNew": false,
                 "monthlyRent": 160,
                 "monthlyCost": 264
@@ -1148,6 +1138,148 @@
             "gap": 45000
           },
           "timeline": [
+            {
+              "date": "2026-12-22",
+              "type": "new",
+              "label": "신규 매물",
+              "detail": "11건 · 9.7억 ~ 10억",
+              "items": [
+                {
+                  "articleId": "2669572282",
+                  "price": 97000,
+                  "where": "1403동 · 저층/14층",
+                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669435316",
+                  "price": 98000,
+                  "where": "1403동 · 4층/14층",
+                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669359311",
+                  "price": 98000,
+                  "where": "1403동 · 저층/14층",
+                  "note": "남향 · 반석(428-0035)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669495609",
+                  "price": 98000,
+                  "where": "1403동 · 저층/14층",
+                  "note": "남향 · 행복동원2공인중개사사무소"
+                },
+                {
+                  "articleId": "2669662277",
+                  "price": 100000,
+                  "where": "1403동 · 7층/14층",
+                  "note": "남향 · 자이하나(031-794-2011)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669151420",
+                  "price": 100000,
+                  "where": "1403동 · 12층/14층",
+                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
+                },
+                {
+                  "articleId": "2669573172",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669662240",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 자이하나(031-794-2011)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669050997",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 큰문공인중개사사무소"
+                },
+                {
+                  "articleId": "2669051012",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 큰문공인중개사사무소"
+                },
+                {
+                  "articleId": "2668968884",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 자이사랑골든벨(031-795-1555)공인중개사사무소"
+                }
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "type": "removed",
+              "label": "매물 내려감",
+              "detail": "10건 · 9.7억 ~ 10억",
+              "items": [
+                {
+                  "articleId": "2668419189",
+                  "price": 97000,
+                  "where": "1403동 · 저층/14층",
+                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
+                },
+                {
+                  "articleId": "2664938317",
+                  "price": 98000,
+                  "where": "1403동 · 저층/14층",
+                  "note": "남향 · 파크공인중개사사무소"
+                },
+                {
+                  "articleId": "2668640976",
+                  "price": 98000,
+                  "where": "1403동 · 4층/14층",
+                  "note": "남향 · 미사서정(031-792-2444)공인중개사사무소"
+                },
+                {
+                  "articleId": "2664437194",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
+                },
+                {
+                  "articleId": "2667644887",
+                  "price": 100000,
+                  "where": "1403동 · 7층/14층",
+                  "note": "남향 · 파크공인중개사사무소"
+                },
+                {
+                  "articleId": "2668424626",
+                  "price": 100000,
+                  "where": "1403동 · 12층/14층",
+                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
+                },
+                {
+                  "articleId": "2668418209",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
+                },
+                {
+                  "articleId": "2668406227",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 자이사랑골든벨(031-795-1555)공인중개사사무소"
+                },
+                {
+                  "articleId": "2668198666",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 자이하나(031-794-2011)공인중개사사무소"
+                },
+                {
+                  "articleId": "2668198720",
+                  "price": 100000,
+                  "where": "1403동 · 고층/14층",
+                  "note": "남동향 · 자이하나(031-794-2011)공인중개사사무소"
+                }
+              ]
+            },
             {
               "date": "2026-12-17",
               "type": "new",
@@ -1423,240 +1555,6 @@
                   "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
                 }
               ]
-            },
-            {
-              "date": "2026-12-08",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "9건 · 9.7억 ~ 10억",
-              "items": [
-                {
-                  "articleId": "2666637691",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2666114960",
-                  "price": 97000,
-                  "where": "1402동 · 저층/11층",
-                  "note": "남향 · 행복동원2공인중개사사무소"
-                },
-                {
-                  "articleId": "2666522223",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남향 · 미사서정(031-792-2444)공인중개사사무소"
-                },
-                {
-                  "articleId": "2666116083",
-                  "price": 98000,
-                  "where": "1402동 · 중층/11층",
-                  "note": "남향 · 행복동원2공인중개사사무소"
-                },
-                {
-                  "articleId": "2666313297",
-                  "price": 100000,
-                  "where": "1403동 · 중층/14층",
-                  "note": "남향 · 소현공인중개사사무소"
-                },
-                {
-                  "articleId": "2666348828",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남향 · 랜드윌공인중개사사무소"
-                },
-                {
-                  "articleId": "2666347301",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2666555733",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2666554785",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 미사강변동일하이빌 공인중개사 사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-08",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "6건 · 9.7억 ~ 10억",
-              "items": [
-                {
-                  "articleId": "2665919200",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2665919070",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2661577494",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남향 · 랜드윌공인중개사사무소"
-                },
-                {
-                  "articleId": "2665117224",
-                  "price": 100000,
-                  "where": "1403동 · 7층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2665351962",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2665839638",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 큰문공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-04",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "6건 · 9.7억 ~ 10억",
-              "items": [
-                {
-                  "articleId": "2665919200",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2665919070",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남동향 · 미사강변동일하이빌공인중개사사무소"
-                },
-                {
-                  "articleId": "2665891299",
-                  "price": 98000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2665857801",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 자이사랑골든벨(031-795-1555)공인중개사사무소"
-                },
-                {
-                  "articleId": "2665839638",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 큰문공인중개사사무소"
-                },
-                {
-                  "articleId": "2665839636",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 큰문공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-04",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "6건 · 9.7억 ~ 10억",
-              "items": [
-                {
-                  "articleId": "2665746784",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남향 · 행복동원2공인중개사사무소"
-                },
-                {
-                  "articleId": "2663228608",
-                  "price": 98000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2665309973",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남향 · 미사서정(031-792-2444)공인중개사사무소"
-                },
-                {
-                  "articleId": "2662977033",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남동향 · 자이사랑골든벨(031-795-1555)공인중개사사무소"
-                },
-                {
-                  "articleId": "2663433678",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남향 · 소현공인중개사사무소"
-                },
-                {
-                  "articleId": "2664940483",
-                  "price": 100000,
-                  "where": "1403동 · 고층/14층",
-                  "note": "남향 · 파크공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-03",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "2건 · 9.7억 ~ 9.8억",
-              "items": [
-                {
-                  "articleId": "2665746784",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남향 · 행복동원2공인중개사사무소"
-                },
-                {
-                  "articleId": "2665741683",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남향 · 행복동원2공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-03",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "2건 · 9.7억 ~ 9.8억",
-              "items": [
-                {
-                  "articleId": "2665369716",
-                  "price": 97000,
-                  "where": "1403동 · 저층/14층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2664938762",
-                  "price": 98000,
-                  "where": "1403동 · 4층/14층",
-                  "note": "남서향 · 파크공인중개사사무소"
-                }
-              ]
             }
           ],
           "transactions": [
@@ -1857,8 +1755,8 @@
             "kbLower": 104000,
             "kbUpper": 114500,
             "activeCount": 17,
-            "newCount": 11,
-            "removedCount": 14,
+            "newCount": 7,
+            "removedCount": 9,
             "askDealGap": -1000,
             "purchasePrice": null,
             "vsPurchase": null,
@@ -1962,11 +1860,11 @@
                 "y": 108000
               },
               {
-                "t": 1797336000000,
+                "t": 1797552000000,
                 "y": 109000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 109000
               }
             ],
@@ -2000,11 +1898,11 @@
                 "y": 101500
               },
               {
-                "t": 1797336000000,
+                "t": 1797552000000,
                 "y": 104000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 104000
               }
             ],
@@ -2046,11 +1944,11 @@
                 "y": 113000
               },
               {
-                "t": 1795694400000,
+                "t": 1795910400000,
                 "y": 114500
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 114500
               }
             ],
@@ -2092,11 +1990,11 @@
                 "y": 108000
               },
               {
-                "t": 1796558400000,
+                "t": 1796774400000,
                 "y": 109000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 109000
               }
             ],
@@ -2106,11 +2004,11 @@
                 "y": 130000
               },
               {
-                "t": 1792843200000,
+                "t": 1793059200000,
                 "y": 130000
               },
               {
-                "t": 1797465600000,
+                "t": 1797897600000,
                 "y": 130000
               }
             ],
@@ -2242,12 +2140,16 @@
               {
                 "t": 1794873600000,
                 "y": 1
+              },
+              {
+                "t": 1797552000000,
+                "y": 1
               }
             ]
           },
           "listings": [
             {
-              "articleId": "2667607869",
+              "articleId": "2669304769",
               "price": 109000,
               "priceText": "10억 9,000",
               "floor": "고층/13층",
@@ -2255,10 +2157,10 @@
               "direction": "남향",
               "description": "신축급 컨디션 채광 밝은집 인프라 우수",
               "realtorName": "제이피공인중개사사무소",
-              "confirmDate": "20261212",
-              "firstSeenAt": "2026-12-14T12:58:12.716515+00:00",
-              "daysOnMarket": 2,
-              "isNew": false
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:23.213656+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
             },
             {
               "articleId": "2664548510",
@@ -2271,7 +2173,7 @@
               "realtorName": "반석공인중개사사무소",
               "confirmDate": "20261127",
               "firstSeenAt": "2026-12-01T02:16:50.027026+00:00",
-              "daysOnMarket": 16,
+              "daysOnMarket": 21,
               "isNew": false
             },
             {
@@ -2285,36 +2187,22 @@
               "realtorName": "리엔파크(단지내) 공인중개사사무소",
               "confirmDate": "20261207",
               "firstSeenAt": "2026-12-08T02:21:31.5143+00:00",
-              "daysOnMarket": 9,
+              "daysOnMarket": 14,
               "isNew": false
             },
             {
-              "articleId": "2668024371",
+              "articleId": "2669684006",
               "price": 110000,
               "priceText": "11억",
               "floor": "고층/13층",
               "buildingName": "1407동",
               "direction": "남향",
-              "description": "채광좋은 밝고 깔끔한 예쁜집",
-              "realtorName": "한마음(426-2700)공인중개사사무소",
-              "confirmDate": "20261214",
-              "firstSeenAt": "2026-12-14T12:58:08.524798+00:00",
-              "daysOnMarket": 2,
-              "isNew": false
-            },
-            {
-              "articleId": "2667879442",
-              "price": 115000,
-              "priceText": "11억 5,000",
-              "floor": "저층/13층",
-              "buildingName": "1405동",
-              "direction": "남동향",
-              "description": "시스템에어컨2대,  식세기 등 옵션 유, 컨디션 최상, 입주협의",
-              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
-              "confirmDate": "20261214",
-              "firstSeenAt": "2026-12-14T12:58:07.151062+00:00",
-              "daysOnMarket": 2,
-              "isNew": false
+              "description": "신축5년차 I 채광우수 I 상일IC 이용편리 I 빠른입주가능",
+              "realtorName": "리버파크공인중개사사무소",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:19.665133+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
             },
             {
               "articleId": "2667857896",
@@ -2327,8 +2215,22 @@
               "realtorName": "리버파크공인중개사사무소",
               "confirmDate": "20261214",
               "firstSeenAt": "2026-12-14T12:58:12.022559+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
+            },
+            {
+              "articleId": "2669297460",
+              "price": 115000,
+              "priceText": "11억 5,000",
+              "floor": "저층/13층",
+              "buildingName": "1405동",
+              "direction": "남동향",
+              "description": "시스템에어컨2대,  식세기 등 옵션 유, 컨디션 최상, 입주협의",
+              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:21.23575+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
             },
             {
               "articleId": "2665432544",
@@ -2341,7 +2243,7 @@
               "realtorName": "신명88공인중개사",
               "confirmDate": "20261202",
               "firstSeenAt": "2026-12-03T07:49:29.38725+00:00",
-              "daysOnMarket": 13,
+              "daysOnMarket": 18,
               "isNew": false
             },
             {
@@ -2355,35 +2257,7 @@
               "realtorName": "미사강변동일하이빌 공인중개사 사무소",
               "confirmDate": "20261203",
               "firstSeenAt": "2026-12-03T07:49:29.866998+00:00",
-              "daysOnMarket": 13,
-              "isNew": false
-            },
-            {
-              "articleId": "2667587513",
-              "price": 120000,
-              "priceText": "12억",
-              "floor": "중층/13층",
-              "buildingName": "1406동",
-              "direction": "남향",
-              "description": "환하게 트인뷰, 신축5년차, 채광 굿, 날짜협의",
-              "realtorName": "자이하나(031-794-2011)공인중개사사무소",
-              "confirmDate": "20261212",
-              "firstSeenAt": "2026-12-14T12:58:09.486485+00:00",
-              "daysOnMarket": 2,
-              "isNew": false
-            },
-            {
-              "articleId": "2667643852",
-              "price": 120000,
-              "priceText": "12억",
-              "floor": "고층/13층",
-              "buildingName": "1404동",
-              "direction": "남향",
-              "description": "파크추천.시스템풀에어컨 북박이 펜트리등 컨디션최상 입주협의",
-              "realtorName": "파크공인중개사사무소",
-              "confirmDate": "20261212",
-              "firstSeenAt": "2026-12-14T12:58:10.16885+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 18,
               "isNew": false
             },
             {
@@ -2397,22 +2271,8 @@
               "realtorName": "소현공인중개사사무소",
               "confirmDate": "20261210",
               "firstSeenAt": "2026-12-14T12:58:11.182525+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
-            },
-            {
-              "articleId": "2668417819",
-              "price": 120000,
-              "priceText": "12억",
-              "floor": "6층/13층",
-              "buildingName": "1406동",
-              "direction": "남서향",
-              "description": "신혼부부추천 관리잘된집 입주협의가능 채광좋은집",
-              "realtorName": "미사강변동일하이빌공인중개사사무소",
-              "confirmDate": "20261216",
-              "firstSeenAt": "2026-12-17T04:28:26.542076+00:00",
-              "daysOnMarket": 0,
-              "isNew": true
             },
             {
               "articleId": "2668113559",
@@ -2425,8 +2285,50 @@
               "realtorName": "소현공인중개사사무소",
               "confirmDate": "20261215",
               "firstSeenAt": "2026-12-17T04:28:27.938809+00:00",
-              "daysOnMarket": 0,
+              "daysOnMarket": 5,
               "isNew": false
+            },
+            {
+              "articleId": "2669578890",
+              "price": 120000,
+              "priceText": "12억",
+              "floor": "6층/13층",
+              "buildingName": "1406동",
+              "direction": "남향",
+              "description": "신혼부부 추천, 시스템2대, 안방 붙박이장, 실링팬 , 강일역 도보",
+              "realtorName": "미사은호(031-793-9006)공인중개사사무소",
+              "confirmDate": "20261222",
+              "firstSeenAt": "2026-12-22T05:06:17.057525+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669506460",
+              "price": 120000,
+              "priceText": "12억",
+              "floor": "고층/13층",
+              "buildingName": "1404동",
+              "direction": "남향",
+              "description": "59, 로얄층, 남향으로채광굿, 관리잘된집,  풀시스템에어컨 붙박이장",
+              "realtorName": "미래로공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:20.55109+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
+            },
+            {
+              "articleId": "2669497141",
+              "price": 120000,
+              "priceText": "12억",
+              "floor": "중층/13층",
+              "buildingName": "1406동",
+              "direction": "남향",
+              "description": "신축5년차. 햇살가득. 5호선강일역.",
+              "realtorName": "미래로공인중개사사무소",
+              "confirmDate": "20261221",
+              "firstSeenAt": "2026-12-22T05:06:21.034616+00:00",
+              "daysOnMarket": 0,
+              "isNew": true
             },
             {
               "articleId": "2667913035",
@@ -2439,7 +2341,7 @@
               "realtorName": "자이하나(031-794-2011)공인중개사사무소",
               "confirmDate": "20261214",
               "firstSeenAt": "2026-12-14T12:58:08.004884+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
             },
             {
@@ -2453,7 +2355,7 @@
               "realtorName": "미사강변동일하이빌공인중개사사무소",
               "confirmDate": "20261201",
               "firstSeenAt": "2026-12-02T01:55:37.596082+00:00",
-              "daysOnMarket": 15,
+              "daysOnMarket": 20,
               "isNew": false
             },
             {
@@ -2467,7 +2369,7 @@
               "realtorName": "미사강변동일하이빌 공인중개사 사무소",
               "confirmDate": "20261201",
               "firstSeenAt": "2026-12-02T01:55:38.180838+00:00",
-              "daysOnMarket": 15,
+              "daysOnMarket": 20,
               "isNew": false
             },
             {
@@ -2481,7 +2383,7 @@
               "realtorName": "큰문공인중개사사무소",
               "confirmDate": "20261210",
               "firstSeenAt": "2026-12-14T12:58:11.637376+00:00",
-              "daysOnMarket": 2,
+              "daysOnMarket": 7,
               "isNew": false
             }
           ],
@@ -2498,26 +2400,10 @@
                 "realtorName": "파크공인중개사사무소",
                 "confirmDate": "20261123",
                 "firstSeenAt": "2026-11-23T11:08:55.299816+00:00",
-                "daysOnMarket": 23,
+                "daysOnMarket": 28,
                 "isNew": false,
                 "monthlyRent": 0,
                 "monthlyCost": 271
-              },
-              {
-                "articleId": "2668419166",
-                "price": 70000,
-                "priceText": "7억",
-                "floor": "고층/13층",
-                "buildingName": "1404동",
-                "direction": "남동향",
-                "description": "입주협의, 풀옵션, 풀에어컨, 붙박이장 유, 반전세 가능, 집상태 최상",
-                "realtorName": "미사은호(031-793-9006)공인중개사사무소",
-                "confirmDate": "20261216",
-                "firstSeenAt": "2026-12-17T04:28:27.486398+00:00",
-                "daysOnMarket": 0,
-                "isNew": true,
-                "monthlyRent": 0,
-                "monthlyCost": 292
               },
               {
                 "articleId": "2668693475",
@@ -2530,6 +2416,22 @@
                 "realtorName": "파크공인중개사사무소",
                 "confirmDate": "20261217",
                 "firstSeenAt": "2026-12-17T04:28:31.29467+00:00",
+                "daysOnMarket": 5,
+                "isNew": false,
+                "monthlyRent": 0,
+                "monthlyCost": 292
+              },
+              {
+                "articleId": "2669333411",
+                "price": 70000,
+                "priceText": "7억",
+                "floor": "고층/13층",
+                "buildingName": "1404동",
+                "direction": "남향",
+                "description": "파크추천.시에어컨 북박이 펜트리등 컨디션최상 입주협의",
+                "realtorName": "파크공인중개사사무소",
+                "confirmDate": "20261221",
+                "firstSeenAt": "2026-12-22T05:06:21.707619+00:00",
                 "daysOnMarket": 0,
                 "isNew": true,
                 "monthlyRent": 0,
@@ -2548,13 +2450,13 @@
                 "realtorName": "파크공인중개사사무소",
                 "confirmDate": "20261215",
                 "firstSeenAt": "2026-12-17T04:28:31.568723+00:00",
-                "daysOnMarket": 0,
+                "daysOnMarket": 5,
                 "isNew": false,
                 "monthlyRent": 120,
                 "monthlyCost": 287
               },
               {
-                "articleId": "2668442501",
+                "articleId": "2669080811",
                 "price": 50000,
                 "priceText": "5억/80",
                 "floor": "고층/13층",
@@ -2562,10 +2464,10 @@
                 "direction": "남동향",
                 "description": "입주협의, 풀에어컨, 붙박이장 유, 보증금 조정가능, 집상태 최상",
                 "realtorName": "미사은호(031-793-9006)공인중개사사무소",
-                "confirmDate": "20261216",
-                "firstSeenAt": "2026-12-17T04:28:28.475942+00:00",
+                "confirmDate": "20261219",
+                "firstSeenAt": "2026-12-22T05:06:21.88841+00:00",
                 "daysOnMarket": 0,
-                "isNew": true,
+                "isNew": false,
                 "monthlyRent": 80,
                 "monthlyCost": 288
               }
@@ -2581,6 +2483,94 @@
             "gap": 50000
           },
           "timeline": [
+            {
+              "date": "2026-12-22",
+              "type": "new",
+              "label": "신규 매물",
+              "detail": "6건 · 10.9억 ~ 12억",
+              "items": [
+                {
+                  "articleId": "2669304769",
+                  "price": 109000,
+                  "where": "1407동 · 고층/13층",
+                  "note": "남향 · 제이피공인중개사사무소"
+                },
+                {
+                  "articleId": "2669684006",
+                  "price": 110000,
+                  "where": "1407동 · 고층/13층",
+                  "note": "남향 · 리버파크공인중개사사무소"
+                },
+                {
+                  "articleId": "2669297460",
+                  "price": 115000,
+                  "where": "1405동 · 저층/13층",
+                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669578890",
+                  "price": 120000,
+                  "where": "1406동 · 6층/13층",
+                  "note": "남향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2669506460",
+                  "price": 120000,
+                  "where": "1404동 · 고층/13층",
+                  "note": "남향 · 미래로공인중개사사무소"
+                },
+                {
+                  "articleId": "2669497141",
+                  "price": 120000,
+                  "where": "1406동 · 중층/13층",
+                  "note": "남향 · 미래로공인중개사사무소"
+                }
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "type": "removed",
+              "label": "매물 내려감",
+              "detail": "6건 · 10.9억 ~ 12억",
+              "items": [
+                {
+                  "articleId": "2667607869",
+                  "price": 109000,
+                  "where": "1407동 · 고층/13층",
+                  "note": "남향 · 제이피공인중개사사무소"
+                },
+                {
+                  "articleId": "2668024371",
+                  "price": 110000,
+                  "where": "1407동 · 고층/13층",
+                  "note": "남향 · 한마음(426-2700)공인중개사사무소"
+                },
+                {
+                  "articleId": "2667879442",
+                  "price": 115000,
+                  "where": "1405동 · 저층/13층",
+                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
+                },
+                {
+                  "articleId": "2667587513",
+                  "price": 120000,
+                  "where": "1406동 · 중층/13층",
+                  "note": "남향 · 자이하나(031-794-2011)공인중개사사무소"
+                },
+                {
+                  "articleId": "2667643852",
+                  "price": 120000,
+                  "where": "1404동 · 고층/13층",
+                  "note": "남향 · 파크공인중개사사무소"
+                },
+                {
+                  "articleId": "2668417819",
+                  "price": 120000,
+                  "where": "1406동 · 6층/13층",
+                  "note": "남서향 · 미사강변동일하이빌공인중개사사무소"
+                }
+              ]
+            },
             {
               "date": "2026-12-17",
               "type": "new",
@@ -2815,168 +2805,6 @@
                 },
                 {
                   "articleId": "2666602463",
-                  "price": 125000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-08",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "6건 · 10.9억 ~ 13억",
-              "items": [
-                {
-                  "articleId": "2666504149",
-                  "price": 109000,
-                  "where": "1407동 · 고층/13층",
-                  "note": "남향 · 제이피공인중개사사무소"
-                },
-                {
-                  "articleId": "2666583088",
-                  "price": 110000,
-                  "where": "1407동 · 9층/13층",
-                  "note": "남향 · 리엔파크(단지내) 공인중개사사무소"
-                },
-                {
-                  "articleId": "2666331700",
-                  "price": 120000,
-                  "where": "1406동 · 6층/13층",
-                  "note": "남향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2666639823",
-                  "price": 120000,
-                  "where": "1405동 · 저층/13층",
-                  "note": "남동향 · 미사은호(031-793-9006)공인중개사사무소"
-                },
-                {
-                  "articleId": "2666602463",
-                  "price": 125000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
-                },
-                {
-                  "articleId": "2666690432",
-                  "price": 130000,
-                  "where": "1404동 · 중층/13층",
-                  "note": "남향 · 1번지힐스테이트공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-08",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "5건 · 10.9억 ~ 13억",
-              "items": [
-                {
-                  "articleId": "2664233899",
-                  "price": 109000,
-                  "where": "1407동 · 고층/13층",
-                  "note": "남향 · 제이피공인중개사사무소"
-                },
-                {
-                  "articleId": "2665075736",
-                  "price": 120000,
-                  "where": "1405동 · 저층/13층",
-                  "note": "남향 · 소현공인중개사사무소"
-                },
-                {
-                  "articleId": "2665244881",
-                  "price": 120000,
-                  "where": "1406동 · 6층/13층",
-                  "note": "남향 · 에이원공인중개사사무소"
-                },
-                {
-                  "articleId": "2665841336",
-                  "price": 125000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
-                },
-                {
-                  "articleId": "2665053411",
-                  "price": 130000,
-                  "where": "1404동 · 중층/13층",
-                  "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-04",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "1건 · 12.5억",
-              "items": [
-                {
-                  "articleId": "2665841336",
-                  "price": 125000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-04",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "2건 · 11억 ~ 12억",
-              "items": [
-                {
-                  "articleId": "2659529779",
-                  "price": 110000,
-                  "where": "1407동 · 고층/13층",
-                  "note": "남향 · 리엔파크(단지내) 공인중개사사무소"
-                },
-                {
-                  "articleId": "2665550309",
-                  "price": 120000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남동향 · 강동어반플로공인중개사사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-03",
-              "type": "new",
-              "label": "신규 매물",
-              "detail": "3건 · 12억 ~ 12억",
-              "items": [
-                {
-                  "articleId": "2665432544",
-                  "price": 119990,
-                  "where": "1406동 · 저층/13층",
-                  "note": "남향 · 신명88공인중개사"
-                },
-                {
-                  "articleId": "2665550309",
-                  "price": 120000,
-                  "where": "1404동 · 고층/13층",
-                  "note": "남동향 · 강동어반플로공인중개사사무소"
-                },
-                {
-                  "articleId": "2665573344",
-                  "price": 120000,
-                  "where": "1406동 · 중층/13층",
-                  "note": "남서향 · 미사강변동일하이빌 공인중개사 사무소"
-                }
-              ]
-            },
-            {
-              "date": "2026-12-03",
-              "type": "removed",
-              "label": "매물 내려감",
-              "detail": "2건 · 12억 ~ 12.5억",
-              "items": [
-                {
-                  "articleId": "2659108088",
-                  "price": 120000,
-                  "where": "1406동 · 중층/13층",
-                  "note": "남서향 · 미사강변동일하이빌 공인중개사 사무소"
-                },
-                {
-                  "articleId": "2665330425",
                   "price": 125000,
                   "where": "1404동 · 고층/13층",
                   "note": "남향 · 푸르지오플러스(031-795-9933)공인중개사사무소"
